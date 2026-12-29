@@ -4,7 +4,7 @@ Senior Android developer in Hyderabad, India. I build with Kotlin and Jetpack Co
 
 ## Links
 
-[Portfolio: duskydrop.com](https://duskydrop.com) | [BrynFlow: brynflow.com](https://brynflow.com) | [LinkedIn](https://www.linkedin.com/in/raiyan-shahid)
+[Portfolio: raiyanshahid.com](https://raiyanshahid.com) | [BrynFlow: brynflow.com](https://brynflow.com) | [LinkedIn](https://www.linkedin.com/in/raiyan-shahid)
 
 ## Apps live on Google Play
 
